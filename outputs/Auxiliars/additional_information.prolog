@@ -1,0 +1,9 @@
+additional_information(be,prt).
+additional_information(be,prog).
+additional_information(did,_).
+additional_information(get,_).
+additional_information(had,_).
+additional_information(have,_).
+additional_information(is,_).
+additional_information(was,_).
+additional_information(were,_).

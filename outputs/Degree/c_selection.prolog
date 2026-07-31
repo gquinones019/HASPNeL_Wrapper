@@ -1,0 +1,10 @@
+c_selection(more,'AdjP').
+c_selection(more,'AdvP').
+c_selection(most,'AdjP').
+c_selection(most,'AdvP').
+c_selection(null_comp,'AdjP').
+c_selection(null_comp,'AdvP').
+c_selection(null_pos,'AdjP').
+c_selection(null_pos,'AdvP').
+c_selection(null_sup,'AdjP').
+c_selection(null_sup,'AdvP').

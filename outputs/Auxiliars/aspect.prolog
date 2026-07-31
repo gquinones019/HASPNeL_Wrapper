@@ -1,0 +1,9 @@
+aspect(be,'PASS').
+aspect(be,'PROG').
+aspect(did,'_').
+aspect(get,'PASS').
+aspect(had,'_').
+aspect(have,'PERF').
+aspect(is,'_').
+aspect(was,'_').
+aspect(were,'_').

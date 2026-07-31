@@ -1,0 +1,2 @@
+negation(never).
+negation(no).

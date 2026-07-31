@@ -1,0 +1,13 @@
+definiteness(all). 
+definiteness(every). 
+definiteness(his). 
+definiteness(my). 
+definiteness(some). 
+definiteness(that). 
+definiteness(the). 
+definiteness(these). 
+definiteness(this). 
+definiteness(those). 
+definiteness(your). 
+definiteness('''s'). 
+definiteness('∅prop'). 
